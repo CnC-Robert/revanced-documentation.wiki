@@ -1,12 +1,12 @@
 # Requirements
 
-- A rooted android device for now
-- Compatible youtube apk (e.g. YouTube v17.20.37 or YouTube Music v5.03.50). The exact same version needs to be installed on your phone
-- Zulu JDK 17 or OpenJDK 17 installed
-- ADB installed
-- Android SDK if you are building the integrations from source
+- ADB
+- Root access
+- The apk you want to patch (e.g. YouTube v17.20.37 or YouTube Music v5.03.50). Make sure the same version of the app is installed on the device
+- Zulu JDK or OpenJDK 17
+- Android SDK if you plan to build the integrations from source
 
-You can obtain the required packages by either [building them from source](Building-from-source) or [downloading the prebuilt packages](Downloading-prebuilt-packages)
+You can continue by either [building everything from source](Building-from-source) or [downloading the prebuilt packages](Downloading-prebuilt-packages).
 
 # Overview
 
