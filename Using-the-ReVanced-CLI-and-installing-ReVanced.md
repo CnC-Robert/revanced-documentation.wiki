@@ -1,17 +1,17 @@
 # Using the CLI
 
-- Make sure your phone is connected and has root access
+1. Make sure your phone is connected and has root access
 
 ```bash
 adb shell su -c exit
 ```
-- Copy the ADB device name
+1. Copy the ADB device name
 
 ```bash
 adb devices
 ```
 
-- Execute the CLI
+1. Run the CLI
 
 ```bash
 java -jar revanced-cli-all.jar -a youtube.apk -c -d device-name -o revanced.apk -p revanced-patches.jar -r -t temp
