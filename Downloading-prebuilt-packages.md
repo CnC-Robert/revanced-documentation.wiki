@@ -1,12 +1,8 @@
 # Downloading the packages
 
-Go to [the packages tab](https://github.com/orgs/revanced/packages) and download the patches and cli under `assets`
+Download the CLI and patches under `assets` from [here](https://github.com/orgs/revanced/packages). You need `revanced-patches-VERSION.jar` and `revanced-cli-VERSION-all.jar`
 
-For the patches you need `revanced-patches-VERSION.jar`
-
-For the CLI you need `revanced-cli-VERSION-all.jar`
-
-For the integrations go to the [releases tab](https://github.com/revanced/revanced-integrations/releases) and download the latest `app-release-unsigned.apk`
+To download the prebuilt integrations visit [the releases](https://github.com/revanced/revanced-integrations/releases) and download the latest apk release.
 
 # Next step
 
