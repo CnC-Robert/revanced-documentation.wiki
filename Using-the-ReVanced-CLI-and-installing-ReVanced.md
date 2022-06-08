@@ -5,13 +5,13 @@
 ```bash
 adb shell su -c exit
 ```
-1. Copy the ADB device name
+2. Copy the ADB device name
 
 ```bash
 adb devices
 ```
 
-1. Run the CLI
+3. Run the CLI
 
 ```bash
 java -jar revanced-cli-all.jar -a youtube.apk -c -d device-name -o revanced.apk -p revanced-patches.jar -r -t temp
