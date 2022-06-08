@@ -1,12 +1,12 @@
 # Building the CLI
 
-Clone the repository
+1. Clone the repository
 
 ```bash
 git clone https://github.com/revanced/revanced-cli && cd revanced-cli
 ```
 
-Build the CLI
+2. Build the CLI
 
 ```bash
 ./gradlew build
