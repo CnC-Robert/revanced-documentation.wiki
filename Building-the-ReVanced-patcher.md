@@ -14,4 +14,4 @@ git clone https://github.com/revanced/revanced-patcher && cd revanced-patcher
 
 # Next step
 
-[Building the ReVanced patches](Building-the-ReVanced-patches.md)
+[Building the ReVanced patches](Building-the-ReVanced-patches)
