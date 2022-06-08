@@ -10,7 +10,7 @@ You can continue by either [building everything from source](Building-from-sourc
 
 # Overview
 
-- [Instructions for installing ReVanced](Instructions-for-installing-ReVanced)
+- [Prerequisites](Prerequisites)
   - [Downloading prebuilt packages](Downloading-prebuilt-packages)
   - [Building from source](Building-from-source)
 	- [1. Building the ReVanced patcher](Building-the-ReVanced-patcher)
