@@ -14,7 +14,7 @@ adb devices
 3. Run the CLI
 
 ```bash
-java -jar revanced-cli-all.jar -a youtube.apk -c -d device-name -o revanced.apk -p revanced-patches.jar -t temp
+java -jar revanced-cli-all.jar -a some.apk -c -d device-name -o revanced.apk -p revanced-patches.jar -t temp
 ```
 
 > A lot of patches require the integrations which you can merge by adding the `-m` flag and passing the `integrations` file as the argument.
