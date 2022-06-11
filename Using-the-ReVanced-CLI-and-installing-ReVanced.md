@@ -1,20 +1,32 @@
 # Using the CLI
 
-1. Make sure your phone is connected and has root access
+1. Make sure your phone is connected
 
 ```bash
+adb shell exit
+```
+
+2. If you plan to use the root variant, check if you have root access
+
+```
 adb shell su -c exit
 ```
-2. Copy the ADB device name
+
+3. Copy the ADB device name
 
 ```bash
 adb devices
 ```
 
-3. Run the CLI
-
+4. Run the CLI
 ```bash
-java -jar revanced-cli-all.jar -a some.apk -c -d device-name -o revanced.apk -p revanced-patches.jar -t temp
+# Root
+java -jar revanced-cli-all.jar -a some.apk -c -d device-name -o revanced.apk -b revanced-patches.jar
+
+# Non Root
+# In the case of YouTube you want to include the patch 'microg-patch' with the option -i.
+# The option '-i' requires you to add patches explicitly (e.g. -i 'microg-patch' -i amoled ...).
+java -jar revanced-cli-all.jar -a some.apk -c -d device-name -o revanced.apk -b revanced-patches.jar --install
 ```
 
 > A lot of patches require the integrations which you can merge by adding the `-m` flag and passing the `integrations` file as the argument.
