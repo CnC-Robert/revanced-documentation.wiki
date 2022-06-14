@@ -24,8 +24,8 @@ adb devices
 java -jar revanced-cli-all.jar -a some.apk -c -d device-name -o revanced.apk -b revanced-patches.jar
 
 # Non Root
-# In the case of YouTube you want to include the patch 'microg-patch' with the option -i.
-# The option '-i' requires you to add patches explicitly (e.g. -i 'microg-patch' -i amoled ...).
+# In the case of YouTube you want to include the patch 'microg-support' with the option -i.
+# The option '-i' requires you to add patches explicitly (e.g. -i 'microg-support' -i amoled ...).
 java -jar revanced-cli-all.jar -a some.apk -c -d device-name -o revanced.apk -b revanced-patches.jar --install
 ```
 
