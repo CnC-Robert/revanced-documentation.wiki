@@ -9,7 +9,7 @@ git clone https://github.com/revanced/revanced-patcher && cd revanced-patcher
 2. Publish the patcher
 
 ```bash
-./gradlew publish
+./gradlew build
 ```
 
 # Next step
