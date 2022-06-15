@@ -12,6 +12,8 @@ git clone https://github.com/revanced/revanced-patcher && cd revanced-patcher
 ./gradlew build
 ```
 
+The file will be located in `build/libs/revanced-patcher-VERSION.jar`
+
 # Next step
 
 [Building the ReVanced patches](Building-the-ReVanced-patches)
