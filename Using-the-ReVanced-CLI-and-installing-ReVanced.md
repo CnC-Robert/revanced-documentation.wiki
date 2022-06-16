@@ -30,5 +30,6 @@ java -jar revanced-cli-all.jar -a some.apk -c -d device-name -o revanced.apk -b 
 ```
 
 > A lot of patches require the integrations which you can merge by adding the `-m` flag and passing the `integrations` file as the argument.
+> If you need the list of patches available, pass in `-l`. For this command to work you MUST specify the patch bundle and APK.
 
 If you specified an ADB device the application should now open on your device and the cli will show logs until the app is closed
