@@ -2,7 +2,7 @@
 
 - ADB
 - x64 or x86 architecture for now
-- The apk you want to patch (e.g. YouTube v17.22.36 or YouTube Music v5.03.50). Make sure the same version of the app is installed on the device
+- The apk you want to patch (e.g. YouTube v17.23.35 or YouTube Music v5.03.50). Make sure the same version of the app is installed on the device
 - Zulu JDK 17
 - Android SDK if you plan to build the integrations from source
 
