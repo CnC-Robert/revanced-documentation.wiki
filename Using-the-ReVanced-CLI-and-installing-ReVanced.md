@@ -20,16 +20,15 @@ adb devices
 
 4. Run the CLI
 ```bash
-# Root
+# Non Root
 java -jar revanced-cli-all.jar -a some.apk -c -d device-name -o revanced.apk -b revanced-patches.jar
 
-# Non Root
-# In the case of YouTube you want to include the patch 'microg-support' with the option -i.
-# The option '-i' requires you to add patches explicitly (e.g. -i 'microg-support' -i amoled ...).
-java -jar revanced-cli-all.jar -a some.apk -c -d device-name -o revanced.apk -b revanced-patches.jar --install
+# Root
+# In the case of YouTube you want to exlude the patch 'microg-support' with the option '-e'. The option '-e' requires you to exclude patches (e.g. -e 'microg-support' -e amoled ...)
+java -jar revanced-cli-all.jar -a some.apk -c -d device-name -o revanced.apk -b revanced-patches.jar
 ```
 
 > A lot of patches require the integrations which you can merge by adding the `-m` flag and passing the `integrations` file as the argument.
-> If you need the list of patches available, pass in `-l`. For this command to work you MUST specify the patch bundle and APK.
+> If you need the list of patches available, pass in `-l`.
 
-If you specified an ADB device the application should now open on your device and the cli will show logs until the app is closed
+If you specified an ADB device the application should now open on your device and the cli will show logs until the app is closed.
