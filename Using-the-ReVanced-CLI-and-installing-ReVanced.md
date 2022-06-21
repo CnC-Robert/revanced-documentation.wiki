@@ -20,7 +20,7 @@ adb devices
 
 4. Run the CLI
 ```bash
-# Non Root
+# Non-Root
 java -jar revanced-cli-all.jar -a some.apk -c -d device-name -o revanced.apk -b revanced-patches.jar
 
 # Root
