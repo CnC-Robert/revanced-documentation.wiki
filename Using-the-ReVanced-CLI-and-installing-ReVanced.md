@@ -21,11 +21,23 @@ adb devices
 4. Run the CLI
 ```bash
 # Non-Root
-java -jar revanced-cli-all.jar -a some.apk -c -d device-name -o revanced.apk -b revanced-patches.jar
+java -jar revanced-cli-all.jar \
+ -a some.apk \
+ -c \
+ -d device-name \
+ -o revanced.apk \
+ -b revanced-patches.jar
 
 # Root
 # In the case of YouTube you want to exlude the patch 'microg-support' with the option '-e'. The option '-e' allows you to exclude patches (e.g. -e 'microg-support' -e amoled ...)
-java -jar revanced-cli-all.jar -a some.apk -c -d device-name -o revanced.apk -b revanced-patches.jar -e microg-support --mount
+java -jar revanced-cli-all.jar 
+ -a some.apk \
+ -c \
+ -d device-name \
+ -o revanced.apk \
+ -b revanced-patches.jar \
+ -e microg-support \
+ --mount
 ```
 
 > A lot of patches require the integrations which you can merge by adding the `-m` flag and passing the `integrations` file as the argument.
