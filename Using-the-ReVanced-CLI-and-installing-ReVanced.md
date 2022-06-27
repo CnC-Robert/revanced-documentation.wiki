@@ -30,7 +30,7 @@ java -jar revanced-cli-all.jar \
 
 # Root
 # In the case of YouTube you want to exlude the patch 'microg-support' with the option '-e'. The option '-e' allows you to exclude patches (e.g. -e 'microg-support' -e amoled ...)
-java -jar revanced-cli-all.jar 
+java -jar revanced-cli-all.jar \
  -a some.apk \
  -c \
  -d device-name \
