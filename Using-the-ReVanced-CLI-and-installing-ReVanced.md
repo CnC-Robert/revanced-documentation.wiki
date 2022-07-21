@@ -36,7 +36,7 @@ adb devices
 | `--experimental` | Skip patch compatibility check | `--experimental` |
 | `-c` / `--clean` | Remove cache directory & patched apk after patching | `-c` |
 | `-h` / `--help` | List all arguments, not all arguments are listed here | `-h` |
-
+| `--custom-aapt2-binary <aapt2binary>` | Use a custom aapt2 binary, using [this file](https://github.com/revanced/aapt2/actions/runs/2512050666) allows you to patch on arm | `--custom-aapt2-binary ./aapt2` |
 
 ## Example commands
 
