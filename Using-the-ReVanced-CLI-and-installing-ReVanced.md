@@ -20,6 +20,11 @@ adb devices
 
 4. Run the CLI
 
+For a full list of commands
+```bash
+java -jar revanced-cli.jar --help
+```
+
 ### Non-root
 
 Patch `stock.apk` and install it to `<device-id>`
@@ -37,7 +42,5 @@ java -jar revanced-cli.jar -a stock.apk -o revanced.apk -b revanced-patches.jar 
 ```
 
 If you specified an ADB device the application should now open on your device and the CLI will show logs until the app is closed.
-
-You can view all arguments with `java -jar revanced-cli.jar --help`
 
 **If you encounter any issues please look at the [common issues](Common-issues) before asking questions.**
