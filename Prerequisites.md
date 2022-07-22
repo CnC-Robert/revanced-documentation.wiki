@@ -17,3 +17,4 @@ You can continue by either [building everything from source](Building-from-sourc
     - [3. Building the ReVanced integrations](Building-the-ReVanced-integrations)
     - [4. Building the ReVanced CLI](Building-the-ReVanced-CLI)
 - [Using the ReVanced CLI and installing ReVanced](Using-the-ReVanced-CLI-and-installing-ReVanced)
+- [Common issues](Common-issues)
